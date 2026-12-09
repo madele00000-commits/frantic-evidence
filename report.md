@@ -1,0 +1,5 @@
+# Frantic Chrome extension dogfood report
+
+- Installed the official Google Chrome for macOS build (159.0.8154.59) downloaded from google.com/chrome, installed the Nameclick extension from the Chrome Web Store, and verified the store page changed to **Remove from Chrome** while the extension ID remained visible in the address bar.
+- On `github.com/sindresorhus`, signed in with Google and ran a real lookup for Sindre Sorhus through the extension at **2026-12-09T01:15:54.375Z UTC**. The server lookup completed and returned lookup `lkp_e0a33237319d43c7bf26d223b2e16dd6` at **2026-12-09T01:15:54.465Z UTC**, showing the Sindre Sorhus result card with an unverified email result.
+- Specific UX note: immediately after installation the extension opened its Dario Amodei LinkedIn demo automatically; I ignored that demo and performed the independent GitHub profile lookup requested here. Google sign-in required two-step approval, after which the extension showed the free lookup allowance and decremented it from 3 to 2 following the completed lookup.
